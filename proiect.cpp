@@ -26,7 +26,7 @@ void back_elementar(int k)
 void back_simplu(int k)
 {
     if(ok)return;
-    if(k>=3)
+    if(k>3)
     {
         for(int i=1; i<=k; i++)
             cout<< st[i]<< " ";
@@ -260,3 +260,4 @@ int main()
 
 return 0;
 }
+
