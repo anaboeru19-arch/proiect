@@ -252,7 +252,7 @@ int main()
                 if(optiune ==9) back_ceulerian(1);
                  v[i]=0;
             }
-            if(!ok) cout<< "Nu s-a gasit un asta in graf.";
+            if(!ok) cout<< "Nu s-a gasit asta in graf.";
             cout << endl;
 
         }
@@ -260,4 +260,5 @@ int main()
 
 return 0;
 }
+
 
